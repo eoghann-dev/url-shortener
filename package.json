@@ -1,0 +1,20 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "description": "Portfolio case study: help a small email-marketing agency share long campaign links and understand which channels drive clicks.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB \"npm --prefix api run dev\" \"npm --prefix web run dev\"",
+    "lint": "npm --prefix api run lint && npm --prefix web run lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
