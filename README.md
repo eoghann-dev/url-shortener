@@ -10,7 +10,7 @@ Long UTM links can break in SMS campaigns, and LinkLoop needs a way to report wh
 
 ## Current status
 
-No product feature tickets are marked Done yet.
+Scaffolding is in progress. No user-facing product features are marked Done yet.
 
 ## Tech stack
 
@@ -29,6 +29,7 @@ No product feature tickets are marked Done yet.
 ### Install
 
 ```bash
+npm install
 npm install --prefix api
 npm install --prefix web
 ```
@@ -37,36 +38,50 @@ npm install --prefix web
 
 Copy `api/.env.example` to `api/.env` and set `DATABASE_URL` to your local PostgreSQL connection. Keep the real `.env` file private.
 
-To create and apply a Prisma migration after defining a model:
+After defining a model in the Prisma schema, create and apply a migration:
 
 ```bash
-cd api
-npm run db:migrate -- --name init
+npm --prefix api run db:migrate -- --name init
 ```
 
 ### Run
 
-Start the web development server:
+Start the API and web development servers together from the repository root:
 
 ```bash
-cd web
 npm run dev
 ```
 
-The API does not yet have a development/start script.
+To start only the API:
+
+```bash
+npm --prefix api run dev
+```
+
+To start only the web app:
+
+```bash
+npm --prefix web run dev
+```
 
 ### Quality checks
 
-Run these from `api/` or `web/`:
+Run linting from the repository root:
 
 ```bash
 npm run lint
-npm test
-npm run format
-npm run format:check
 ```
 
-There are no test files yet; the current test command runs `vitest run`.
+Run tests and formatting checks in each app:
+
+```bash
+npm --prefix api test
+npm --prefix api run format:check
+npm --prefix web test
+npm --prefix web run format:check
+```
+
+Format files with `npm --prefix api run format` or `npm --prefix web run format`.
 
 ## Project structure
 

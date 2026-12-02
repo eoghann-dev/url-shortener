@@ -4,7 +4,7 @@
 
 | ID | Title | Status | Blocked by |
 |---|---|---|---|
-| T-000 | Scaffolding the application | In Progress | — |
+| T-000 | Scaffolding the application | Done (2026-12-02) | — |
 | T-001 | Signing in to the agency dashboard | Todo | T-000 |
 | T-002 | Creating and viewing short links | Todo | T-000, T-001 |
 | T-003 | Redirecting short links and counting clicks | Todo | T-000, T-002 |
@@ -13,16 +13,16 @@
 
 ## T-000 — Scaffolding the application
 
-**Status:** In Progress  
+**Status:** Done — 2026-12-02  
 **Blocked by:** —  
 **Read first:** [PROJECT.md](./PROJECT.md), [architecture.md](./docs/specs/architecture.md)
 
 **Acceptance criteria**
-- [ ] Root scripts run the `api/` Express app and `web/` React/Vite app.
-- [ ] Both apps use JavaScript; `api/` contains Prisma schema and migration setup.
-- [ ] Linting, formatting, and test commands are configured and pass on the empty scaffold.
-- [ ] Environment variables are documented in `.env.example`; secrets are not committed.
-- [ ] A README skeleton explains prerequisites, setup, environment, and available scripts.
+- [x] Root scripts run the `api/` Express app and `web/` React/Vite app.
+- [x] Both apps use JavaScript; `api/` contains Prisma schema and migration setup.
+- [x] Linting, formatting, and test commands are configured and pass on the empty scaffold.
+- [x] Environment variables are documented in `.env.example`; secrets are not committed.
+- [x] A README skeleton explains prerequisites, setup, environment, and available scripts.
 
 ## T-001 — Signing in to the agency dashboard
 
